@@ -2,14 +2,14 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "backend for project ams system",
-  "main": "server.js",
+  "main": "app.js",
   "type": "module",
   "imports": {
     "#/*":"./src/*"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon --env-file=.env server.js"
+    "dev": "nodemon --env-file=.env ./src/app.js"
   },
   "author": "mahesh",
   "license": "ISC",
