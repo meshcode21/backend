@@ -4,10 +4,12 @@ import userRoute from './routes/userRoute.js'
 import studentRoute from './routes/studentRoute.js'
 import { authenticate, authorize } from './middlewares/authMiddleware.js';
 import admissionRoutes from './routes/admissionRoutes.js'
+import cors from 'cors'
 
 const app = express();
 
 app.use(express.json())
+app.use(cors())
 
 app.get('/', (req, res) => {
     res.send('Hello, World!');
